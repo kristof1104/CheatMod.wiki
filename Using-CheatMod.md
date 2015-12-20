@@ -1,0 +1,1 @@
+At any time in the game, click on any non-player area and click on CheatMode.
